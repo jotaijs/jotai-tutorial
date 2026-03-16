@@ -20,7 +20,7 @@ The atom we created is to be passed to \`useState\` hook with the help of jotai 
 Jotai considers anything to be an atom so you can create any type of atom you want whether it is atom of objects, arrays, or nested objects.
 ~~~js
 const friendObj = atom({ name: "John", online: false });
-const cities = atom([ "Tokoyo", "Kyoto", "Osaka" ]);
+const cities = atom([ "Tokyo", "Kyoto", "Osaka" ]);
 const nestedObj = atom({ friend1: { name: "John", age: 18 } });
 ~~~
 `;
